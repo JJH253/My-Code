@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QR Video Page</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 16px;
+      padding: 16px;
+    }
+    .video-container {
+      width: 100%;
+      max-width: 420px; /* portrait */
+    }
+    .video-landscape {
+      width: 100%;
+      max-width: 720px; /* landscape */
+    }
+    video {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <!-- Portrait Video 1 -->
+  <div class="video-container">
+    <video autoplay muted loop playsinline>
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Portrait Video 2 -->
+  <div class="video-container">
+    <video autoplay muted loop playsinline>
+      <source src="video2.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Landscape Video -->
+  <div class="video-landscape">
+    <video autoplay muted loop playsinline>
+      <source src="video3.mp4" type="video/mp4">
+    </video>
+  </div>
+</body>
+</html>
